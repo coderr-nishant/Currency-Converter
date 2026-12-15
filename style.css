@@ -1,0 +1,95 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+h2{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 2rem;
+    color: #131B2B;
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color:#A9CDB8 ;
+}
+
+
+.container{
+    background-color:#E4EEEA ;
+    border: 3px solid #B7DABB;
+    padding: 4rem;
+    min-width: 60vh;
+    min-height: 50vh;
+    border-radius: 2rem;
+}
+
+form {
+  margin: 2rem 0 1rem 0;
+}
+
+form input,select,button{
+    width: 100%;
+    border: none;
+    outline: none;
+    border-radius: 0.75rem;
+}
+
+form input{
+    border: 1px solid #B7DABB;
+    font-size: 2rem;
+    height: 2.5rem;
+    padding-left: 1rem;
+    color: #131B2B;
+}
+
+.dropdown{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 2rem;
+}
+
+.dropdown i{
+    margin-top:2.5rem ;
+    font-size: 1.5rem;
+}
+.select-container img{
+    max-width: 3rem;
+}
+
+.select-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0.9rem;
+    width: 6.7rem;
+    border-radius: 0.5rem;
+    border: 1px solid #B7DABB;
+}
+.select-container img,select{
+    padding: 0 1px 0 0.1px;
+}
+
+.select-container select{
+    font-size: 0.8rem;
+    width: auto;
+} 
+.msg{
+    margin: 2rem 0 2rem 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: large;
+}
+
+form button{
+    height: 3rem ;
+    background-color: #3E8E7E;
+    color: #131B2B;
+    font-size: large;
+    cursor: pointer;
+}

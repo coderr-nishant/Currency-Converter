@@ -1,95 +1,150 @@
-*{
+* {
     margin: 0;
     padding: 0;
+    box-sizing: border-box;
 }
-h2{
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #A9CDB8;
+    padding: 1rem;
+}
+
+h2 {
     display: flex;
     justify-content: center;
     align-items: center;
     font-size: 2rem;
     color: #131B2B;
+    text-align: center;
 }
 
-body{
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    min-height: 100vh;
-    background-color:#A9CDB8 ;
-}
-
-
-.container{
-    background-color:#E4EEEA ;
+.container {
+    background-color: #E4EEEA;
     border: 3px solid #B7DABB;
-    padding: 4rem;
-    min-width: 60vh;
-    min-height: 50vh;
+    padding: 3rem;
+    width: 100%;
+    max-width: 500px;
     border-radius: 2rem;
 }
 
 form {
-  margin: 2rem 0 1rem 0;
+    margin: 2rem 0 1rem 0;
 }
 
-form input,select,button{
+form input,
+form select,
+form button {
     width: 100%;
     border: none;
     outline: none;
     border-radius: 0.75rem;
 }
 
-form input{
+form input {
     border: 1px solid #B7DABB;
-    font-size: 2rem;
+    font-size: 1.5rem;
     height: 2.5rem;
     padding-left: 1rem;
     color: #131B2B;
 }
 
-.dropdown{
+.dropdown {
     display: flex;
     justify-content: space-between;
+    align-items: center;
+    gap: 0.5rem;
     margin-top: 2rem;
 }
 
-.dropdown i{
-    margin-top:2.5rem ;
+.dropdown i {
+    margin-top: 1.5rem;
     font-size: 1.5rem;
+    flex-shrink: 0;
 }
-.select-container img{
+
+.select-container img {
     max-width: 3rem;
 }
 
-.select-container{
+.select-container {
     display: flex;
     justify-content: center;
     align-items: center;
-    margin: 0.9rem;
-    width: 6.7rem;
+    margin: 0.9rem 0;
+    width: 7rem;
     border-radius: 0.5rem;
     border: 1px solid #B7DABB;
 }
-.select-container img,select{
-    padding: 0 1px 0 0.1px;
+
+.select-container img {
+    width: 2.5rem;
+    padding: 0;
 }
 
-.select-container select{
+.select-container select {
     font-size: 0.8rem;
     width: auto;
-} 
-.msg{
-    margin: 2rem 0 2rem 0;
+    min-width: 0;
+}
+
+.msg {
+    margin: 2rem 0;
     display: flex;
     justify-content: center;
     align-items: center;
     font-size: large;
+    text-align: center;
 }
 
-form button{
-    height: 3rem ;
+form button {
+    height: 3rem;
     background-color: #3E8E7E;
     color: #131B2B;
     font-size: large;
     cursor: pointer;
+}
+
+@media (max-width: 600px) {
+    .container {
+        padding: 2rem 1.5rem;
+        border-radius: 1.5rem;
+    }
+
+    h2 {
+        font-size: 1.6rem;
+    }
+
+    .dropdown {
+        gap: 0.3rem;
+    }
+
+    .select-container {
+        width: 6rem;
+    }
+
+    .dropdown i {
+        font-size: 1.2rem;
+    }
+}
+
+@media (max-width: 350px) {
+    .container {
+        padding: 1.5rem 1rem;
+    }
+
+    h2 {
+        font-size: 1.4rem;
+    }
+
+    .select-container {
+        width: 5.3rem;
+    }
+
+    .select-container img {
+        width: 2rem;
+    }
 }
